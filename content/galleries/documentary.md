@@ -1,6 +1,6 @@
 ---
 title: Projects
-order: 3
+order: 5
 rows:
   - layout: A
   - layout: B
