@@ -2,7 +2,7 @@
 title: Portraits
 order: 1
 rows:
-  - layout: B
+  - layout: A
     photos:
       - image: /media/nb1.jpeg
       - image: /media/nb2.jpeg
@@ -30,5 +30,9 @@ rows:
       - image: /media/sveta3.jpeg
       - image: /media/dscf2196.jpg
       - image: /media/sveta5.jpeg
+  - layout: A
+    photos:
+      - image: /media/masha2.jpeg
+      - image: /media/masha1.jpeg
 show: true
 ---
