@@ -1,5 +1,6 @@
 ---
 title: Couples
+order: 2
 rows:
   - layout: A
     photos:
