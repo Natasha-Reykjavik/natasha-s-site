@@ -8,10 +8,6 @@ rows:
       - image: /media/nb5.jpeg
       - image: /media/nb4.jpeg
       - image: /media/nb3.jpeg
-  - layout: A
-    photos:
-      - image: /media/asdis1.jpeg
-      - image: /media/asdis2.jpeg
   - layout: B
     photos:
       - image: /media/siggi1.jpeg
@@ -23,5 +19,9 @@ rows:
     photos:
       - image: /media/ana1.jpeg
       - image: /media/ana2.jpeg
+  - layout: A
+    photos:
+      - image: /media/asdis1.jpeg
+      - image: /media/asdis2.jpeg
 show: true
 ---
