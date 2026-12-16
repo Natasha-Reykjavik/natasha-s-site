@@ -5,5 +5,12 @@ rows:
     photos:
       - image: /media/maryanna1.jpeg
       - image: /media/maryanna2.jpeg
+  - layout: B
+    photos:
+      - image: /media/aa1.jpeg
+      - image: /media/aa2.jpeg
+      - image: /media/aa5.jpeg
+      - image: /media/aa3.jpeg
+      - image: /media/aa4.jpeg
 show: true
 ---
