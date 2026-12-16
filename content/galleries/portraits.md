@@ -23,5 +23,11 @@ rows:
     photos:
       - image: /media/asdis1.jpeg
       - image: /media/asdis2.jpeg
+  - layout: D
+    photos:
+      - image: /media/sveta1.jpeg
+      - image: /media/sveta3.jpeg
+      - image: /media/dscf2196.jpg
+      - image: /media/sveta5.jpeg
 show: true
 ---
