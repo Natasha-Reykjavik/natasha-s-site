@@ -1,5 +1,6 @@
 ---
 title: Portraits
+order: 1
 rows:
   - layout: B
     photos:
