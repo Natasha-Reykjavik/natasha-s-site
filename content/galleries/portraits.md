@@ -1,4 +1,12 @@
 ---
 title: Portraits
+rows:
+  - layout: B
+    photos:
+      - image: /media/nb1.jpeg
+      - image: /media/nb2.jpeg
+      - image: /media/nb5.jpeg
+      - image: /media/nb4.jpeg
+      - image: /media/nb3.jpeg
 show: true
 ---
