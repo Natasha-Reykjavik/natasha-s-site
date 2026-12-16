@@ -1,5 +1,6 @@
 ---
 title: Nature
+order: 4
 rows:
   - layout: A
     photos:
