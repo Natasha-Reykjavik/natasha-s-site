@@ -19,5 +19,9 @@ rows:
       - image: /media/siggi3.jpeg
       - image: /media/siggi4.jpeg
       - image: /media/siggi5.jpg
+  - layout: C
+    photos:
+      - image: /media/ana1.jpeg
+      - image: /media/ana2.jpeg
 show: true
 ---
