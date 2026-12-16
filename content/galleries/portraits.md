@@ -8,5 +8,12 @@ rows:
       - image: /media/nb5.jpeg
       - image: /media/nb4.jpeg
       - image: /media/nb3.jpeg
+  - layout: B
+    photos:
+      - image: /media/siggi1.jpeg
+      - image: /media/siggi2.jpeg
+      - image: /media/siggi3.jpeg
+      - image: /media/siggi4.jpeg
+      - image: /media/siggi5.jpg
 show: true
 ---
