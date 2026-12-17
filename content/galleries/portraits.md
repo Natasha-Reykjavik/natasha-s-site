@@ -17,7 +17,7 @@ rows:
     photos:
       - image: /media/x3.jpg
       - image: /media/x2.jpg
-      - image: /media/x1.jpg
+      - image: /media/x6.jpg
       - image: /media/x4.jpg
   - layout: B
     photos:
