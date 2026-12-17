@@ -13,5 +13,9 @@ rows:
       - image: /media/aa5.jpeg
       - image: /media/aa3.jpeg
       - image: /media/aa4.jpeg
+  - layout: C
+    photos:
+      - image: /media/mary4.jpeg
+      - image: /media/mary6.jpeg
 show: true
 ---
