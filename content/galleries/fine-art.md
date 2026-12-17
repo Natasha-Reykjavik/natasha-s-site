@@ -28,5 +28,11 @@ rows:
       - image: /media/dscf8209-2.jpg
       - image: /media/dscf7658-2.jpg
       - image: /media/dscf7854-2.jpg
+  - layout: D
+    photos:
+      - image: /media/dscf2909.jpg
+      - image: /media/dscf2672.jpg
+      - image: /media/olga1.jpg
+      - image: /media/olga3.jpg
 show: true
 ---
