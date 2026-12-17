@@ -15,5 +15,11 @@ rows:
       - image: /media/gl4.jpeg
       - image: /media/gl3.jpeg
       - image: /media/gl1.jpeg
+  - layout: D
+    photos:
+      - image: /media/dscf5939.jpg
+      - image: /media/dscf5805.jpg
+      - image: /media/dscf5867.jpg
+      - image: /media/dscf5889.jpg
 show: true
 ---
