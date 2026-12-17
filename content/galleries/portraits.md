@@ -9,6 +9,16 @@ rows:
       - image: /media/nb5.jpeg
       - image: /media/nb4.jpeg
       - image: /media/nb3.jpeg
+  - layout: A
+    photos:
+      - image: /media/masha2.jpeg
+      - image: /media/masha1.jpeg
+  - layout: D
+    photos:
+      - image: /media/x3.jpg
+      - image: /media/x2.jpg
+      - image: /media/x1.jpg
+      - image: /media/x4.jpg
   - layout: B
     photos:
       - image: /media/siggi1.jpeg
@@ -30,10 +40,5 @@ rows:
       - image: /media/sveta3.jpeg
       - image: /media/dscf2196.jpg
       - image: /media/sveta5.jpeg
-  - layout: A
-    photos:
-      - image: /media/masha2.jpeg
-      - image: /media/masha1.jpeg
-  - layout: D
 show: true
 ---
