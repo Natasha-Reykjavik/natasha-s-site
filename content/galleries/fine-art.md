@@ -11,6 +11,19 @@ rows:
       - image: /media/yaga3.jpeg
   - layout: D
     photos:
+      - image: /media/dscf2909.jpg
+      - image: /media/dscf2672.jpg
+      - image: /media/olga1.jpg
+      - image: /media/olga3.jpg
+  - layout: B
+    photos:
+      - image: /media/sh4.jpg
+      - image: /media/dscf7897-2.jpg
+      - image: /media/dscf8209-2.jpg
+      - image: /media/dscf7658-2.jpg
+      - image: /media/dscf7854-2.jpg
+  - layout: D
+    photos:
       - image: /media/gl2.jpeg
       - image: /media/gl4.jpeg
       - image: /media/gl3.jpeg
@@ -21,18 +34,5 @@ rows:
       - image: /media/dscf5805.jpg
       - image: /media/dscf5867.jpg
       - image: /media/dscf5939.jpg
-  - layout: B
-    photos:
-      - image: /media/sh4.jpg
-      - image: /media/dscf7897-2.jpg
-      - image: /media/dscf8209-2.jpg
-      - image: /media/dscf7658-2.jpg
-      - image: /media/dscf7854-2.jpg
-  - layout: D
-    photos:
-      - image: /media/dscf2909.jpg
-      - image: /media/dscf2672.jpg
-      - image: /media/olga1.jpg
-      - image: /media/olga3.jpg
 show: true
 ---
