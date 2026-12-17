@@ -21,5 +21,12 @@ rows:
       - image: /media/dscf5805.jpg
       - image: /media/dscf5867.jpg
       - image: /media/dscf5939.jpg
+  - layout: B
+    photos:
+      - image: /media/sh4.jpg
+      - image: /media/dscf7897-2.jpg
+      - image: /media/dscf8209-2.jpg
+      - image: /media/dscf7658-2.jpg
+      - image: /media/dscf7854-2.jpg
 show: true
 ---
