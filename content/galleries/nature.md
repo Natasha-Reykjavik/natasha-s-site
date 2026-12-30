@@ -16,5 +16,12 @@ rows:
       - image: /media/dscf9462.jpg
       - image: /media/dscf9093.jpg
       - image: /media/dscf9419.jpg
+  - layout: B
+    photos:
+      - image: /media/dscf7337-2.jpg
+      - image: /media/dscf7610-2.jpg
+      - image: /media/dscf7494-2.jpg
+      - image: /media/dscf7338-2.jpg
+      - image: /media/dscf7621-2.jpg
 show: true
 ---
