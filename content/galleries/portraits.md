@@ -32,13 +32,6 @@ rows:
       - image: /media/siggi3.jpeg
       - image: /media/siggi4.jpeg
       - image: /media/siggi5.jpg
-  - layout: D
-    photos:
-      - image: /media/sveta1.jpeg
-      - image: /media/sveta3.jpeg
-      - image: /media/dscf2196.jpg
-      - image: /media/sveta5.jpeg
-  - layout: A
   - layout: B
     photos:
       - image: /media/el4.jpeg
@@ -46,5 +39,11 @@ rows:
       - image: /media/el5.jpeg
       - image: /media/dscf8041-2.jpg
       - image: /media/el3.jpeg
+  - layout: D
+    photos:
+      - image: /media/sveta1.jpeg
+      - image: /media/sveta3.jpeg
+      - image: /media/dscf2196.jpg
+      - image: /media/sveta5.jpeg
 show: true
 ---
