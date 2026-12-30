@@ -15,7 +15,7 @@ rows:
       - image: /media/dscf8785-2.jpg
       - image: /media/dscf8830-2.jpg
       - image: /media/dscf9234-3.jpg
-  - layout: A
+  - layout: C
     photos:
       - image: /media/dscf0432-2.jpg
       - image: /media/dscf0454-2.jpg
