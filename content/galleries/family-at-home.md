@@ -2,12 +2,13 @@
 title: Daily life
 order: 3
 rows:
-  - layout: D
+  - layout: B
     photos:
-      - image: /media/f2.jpg
       - image: /media/f3.jpg
-      - image: /media/f4.jpg
+      - image: /media/f7.jpg
       - image: /media/f1.jpg
+      - image: /media/f4.jpg
+      - image: /media/f5.jpg
   - layout: D
     photos:
       - image: /media/dscf9080.jpg
