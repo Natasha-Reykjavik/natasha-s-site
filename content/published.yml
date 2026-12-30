@@ -3,7 +3,7 @@ groups:
     items:
       - text: Heimildin — columns, 2023–2024
         show: true
-      - text: Víðsjá (RÚV) — columns, 2022
+      - text: Víðsjá (RÚV) — columns, 2022, 2026
         show: true
       - text: Tímarit Máls og menningar — poetry and essays, 2022–2025
         show: true
@@ -28,10 +28,13 @@ groups:
         show: true
   - heading: Her work in translation
     items:
-      - text: German — <em>Ein Alb kommt zu Besuch</em>, ELIF Verlag, 2027 (forthcoming)
+      - text: >-
+          German — <em>Ein Alb kommt zu Besuch</em>, ELIF Verlag, 2027
+          (forthcoming)
         show: true
-      - text: Swedish — <em>Mara kommer på besök</em>, Ramús förlag, 2026, translated by
-          the author
+      - text: >-
+          Swedish — <em>Mara kommer på besök</em>, Ramús förlag, 2026,
+          translated by the author
         show: true
       - text: Italian — poems in <em>Internazionale</em>, 2026
         show: true
