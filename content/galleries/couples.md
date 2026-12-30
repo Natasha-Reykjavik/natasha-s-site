@@ -8,6 +8,12 @@ rows:
       - image: /media/maryanna2.jpeg
   - layout: D
     photos:
+      - image: /media/b1.jpg
+      - image: /media/b3.jpg
+      - image: /media/b4.jpg
+      - image: /media/b2.jpg
+  - layout: D
+    photos:
       - image: /media/kb3.jpg
       - image: /media/kb1.jpg
       - image: /media/kb2.jpg
