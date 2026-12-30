@@ -11,10 +11,10 @@ rows:
       - image: /media/f5.jpg
   - layout: D
     photos:
-      - image: /media/dscf9080.jpg
-      - image: /media/dscf8785.jpg
-      - image: /media/dscf9008.jpg
-      - image: /media/dscf9234.jpg
+      - image: /media/dscf0940-3.jpg
+      - image: /media/dscf1172-4.jpg
+      - image: /media/dscf1462-3.jpg
+      - image: /media/dscf1341-2.jpg
   - layout: B
     photos:
       - image: /media/ju3.jpg
@@ -22,5 +22,11 @@ rows:
       - image: /media/ju5.jpg
       - image: /media/ju2.jpg
       - image: /media/ju4.jpg
+  - layout: D
+    photos:
+      - image: /media/dscf9080.jpg
+      - image: /media/dscf8785.jpg
+      - image: /media/dscf9008.jpg
+      - image: /media/dscf9234.jpg
 show: true
 ---
