@@ -40,5 +40,11 @@ rows:
       - image: /media/el5.jpeg
       - image: /media/dscf8041-2.jpg
       - image: /media/el3.jpeg
+  - layout: D
+    photos:
+      - image: /media/an1.jpeg
+      - image: /media/dscf8940-zerno-2.jpg
+      - image: /media/dscf8876-zerno.jpg
+      - image: /media/dscf8690-zerno-4.jpg
 show: true
 ---
