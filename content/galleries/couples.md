@@ -6,10 +6,6 @@ rows:
     photos:
       - image: /media/maryanna1.jpeg
       - image: /media/maryanna2.jpeg
-  - layout: C
-    photos:
-      - image: /media/mary4.jpeg
-      - image: /media/mary6.jpeg
   - layout: D
     photos:
       - image: /media/kb3.jpg
