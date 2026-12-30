@@ -2,10 +2,6 @@
 title: Nature
 order: 6
 rows:
-  - layout: A
-    photos:
-      - image: /media/forest-cristall-2-1.jpg
-      - image: /media/forest-cristall-3.jpg
   - layout: B
     photos:
       - image: /media/frst1.jpeg
@@ -13,5 +9,12 @@ rows:
       - image: /media/frst5.jpeg
       - image: /media/frst2.jpeg
       - image: /media/frst3.jpeg
+  - layout: B
+    photos:
+      - image: /media/dscf9105.jpg
+      - image: /media/dscf9418.jpg
+      - image: /media/dscf9462.jpg
+      - image: /media/dscf9093.jpg
+      - image: /media/dscf9419.jpg
 show: true
 ---
