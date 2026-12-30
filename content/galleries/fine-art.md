@@ -9,6 +9,13 @@ rows:
       - image: /media/yaga5.jpeg
       - image: /media/yaga4.jpeg
       - image: /media/yaga3.jpeg
+  - layout: B
+    photos:
+      - image: /media/j5.jpg
+      - image: /media/j3.jpg
+      - image: /media/j1.jpg
+      - image: /media/j2.jpg
+      - image: /media/j4.jpg
   - layout: D
     photos:
       - image: /media/dscf2909.jpg
