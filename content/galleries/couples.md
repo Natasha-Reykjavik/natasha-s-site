@@ -17,5 +17,11 @@ rows:
       - image: /media/aa5.jpeg
       - image: /media/aa3.jpeg
       - image: /media/aa4.jpeg
+  - layout: D
+    photos:
+      - image: /media/kb3.jpg
+      - image: /media/kb1.jpg
+      - image: /media/kb2.jpg
+      - image: /media/kb4.jpg
 show: true
 ---
