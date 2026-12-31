@@ -1,6 +1,21 @@
 ---
 heading: Natasha S.
 role: Photographer
-image: ''
+image_bw: true
 ---
-Natasha S. photographs the world she also writes about: writers and readings in Reykjavík's literary scene, families at home, and her own series on home and belonging. A journalist by training and a prize-winning poet, she works close to people and the stories around them.
+A blink of an eye,
+A snap of a shutter.
+How else do you freeze time
+If not with a camera?
+Moment.
+Smile.
+Feeling:
+Present.
+Capturing through a lens,
+Tense, evanescent.
+Invest in the memories,
+So the past lives on.
+A blink of an eye.
+Click!
+And the moment is gone.
+
